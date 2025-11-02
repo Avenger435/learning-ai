@@ -1,0 +1,1 @@
+"""Tests for Custom Recipe Generator."""

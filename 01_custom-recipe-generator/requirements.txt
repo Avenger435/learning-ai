@@ -1,0 +1,25 @@
+# Core dependencies
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# AI SDKs (choose based on your provider)
+openai>=1.0.0
+azure-ai-inference>=1.0.0b1
+azure-identity>=1.15.0
+
+# Optional: For advanced features
+pydantic>=2.0.0
+fastapi>=0.100.0  # For web API
+uvicorn>=0.23.0   # For web server
+gradio>=4.0.0     # For web UI
+
+# Development and testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+
+# Logging and utilities
+structlog>=23.0.0
+rich>=13.0.0  # For beautiful CLI output
